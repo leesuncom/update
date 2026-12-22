@@ -15,7 +15,9 @@ androidpolice.com
 aol.com
 aomedia.org
 apnic.net
+arkm.com
 armorgames.com
+arweave.net
 asterdex.com
 atomicwallet.io
 audio.com
@@ -52,8 +54,10 @@ celer.network
 ch-werner.de
 chii.in
 chinaaction.org
+chroniclejournal.com
 churchofjesuschrist.org
 cia.gov
+clash.md
 clockwise.ee
 coinbase.com
 coindesk.com
@@ -73,6 +77,7 @@ dala8.xyz
 dealmoon.co.uk
 defillama.com
 denpasoft.com
+derive.xyz
 dexscreener.com
 dextools.io
 digg.com
@@ -104,6 +109,7 @@ fril.jp
 gamerant.com
 gamma.app
 gdax.com
+geckoterminal.com
 gemini.com
 gfycat.com
 globaltrust.eu
@@ -165,6 +171,7 @@ miobt.com
 mocortech.com
 models.dev
 moengage.com
+morpho.org
 mouser.tw
 muse.ai
 musixmatch.com
@@ -191,6 +198,7 @@ osl.com
 ourdream.ai
 outlookindia.com
 pancakeswap.info
+paragraph.com
 patreonusercontent.com
 perchance.org
 pexpay.com
@@ -226,6 +234,7 @@ singtao.tv
 sleazyfork.org
 snap-dev.net
 snapchat.com
+sofi.com
 softonic.cn
 soundon.fm
 ssrtool.us
@@ -256,8 +265,6 @@ traderjoexyz.com
 trouter.io
 trustwallet.com
 twitchsvc.net
-vlike.work
-vpsxb.net
 udomain.hk
 ulifestyle.com.hk
 uniswap.org
@@ -266,9 +273,12 @@ uscardforum.com
 uscnpm.com
 usdc.com
 v2ph.com
+vlike.work
+vpsxb.net
 vuze.com
 walletconnect.com
 wa.me
+wbtc.network
 web3modal.com
 wiki2.org
 wikiquote.org
@@ -291,6 +301,8 @@ api.ffbbbdc6d3c353211fe2ba39c9f744cd.com
 api.ipify.org
 api.jsonsilo.com
 api.unisvg.com
+app.aevo.xyz
+app.gammaswap.com
 full:app.hyperliquid.xyz
 full:app.hyperswap.exchange
 a.basemaps.cartocdn.com
@@ -301,7 +313,9 @@ dmhy.anoneko.com
 en.softonic.com
 gamefaqs.gamespot.com
 gateway.irys.xyz
+gh.llkk.cc
 images.prismic.io
+ipfs.filebase.io
 json2.dcinside.com
 nexus-websocket-a.intercom.io
 full:nitrous.motortrend.com
